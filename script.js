@@ -61,3 +61,16 @@ document.querySelectorAll('[data-year]').forEach(e=>e.textContent=new Date().get
     });
   }
 })();
+
+/* Pricing: switch the paid plan between monthly and yearly. Both prices are
+   also written out in the note under it, so nothing depends on this. */
+document.querySelectorAll('.period-switch').forEach((group) => {
+  const plan = group.closest('.plan');
+  group.querySelectorAll('button').forEach((button) => {
+    button.addEventListener('click', () => {
+      const period = button.dataset.period;
+      group.querySelectorAll('button').forEach((b) => b.setAttribute('aria-pressed', String(b === button)));
+      plan.querySelectorAll('[data-monthly]').forEach((el) => { el.textContent = el.dataset[period]; });
+    });
+  });
+});
