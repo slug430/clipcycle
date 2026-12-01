@@ -159,6 +159,7 @@ h1 .dot,h2 .dot{color:var(--pink)}
 .float-card.capture-note{right:-4px;top:190px;font-size:12px;padding:10px 12px}
 .hero-dillo{width:84px;height:84px;right:0;top:-14px}
 .value-strip{justify-content:flex-start;font-size:11px;gap:8px}
+.feature-grid.bento{grid-template-columns:1fr}
 .bento .feature-card{padding:10px 10px 22px}
 .bento .feature-card>:not(.viz){margin-inline:10px}
 .viz{height:160px;padding:14px}
