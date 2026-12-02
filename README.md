@@ -1,6 +1,6 @@
 # ClipCycle website
 
-Public contact: clipadillo.creator@gmail.com
+Public contact: hello@getclipadillo.com
 
 ## Upload to GitHub
 
