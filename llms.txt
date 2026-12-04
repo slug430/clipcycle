@@ -1,0 +1,33 @@
+# Clipadillo
+
+> Clipadillo is a web app for short-video creators. It is a content coach, planner and video studio in one: tailored video ideas, 4, 8 or 12-week plans, ideas you can save by voice, a video editor with hooks and captions, repost picks for older clips, and results that suggest what to try next. It has a Free plan, and Pro costs €9.99 a month or €99.99 a year.
+
+Clipadillo is made by Lumaca Labs Limited, registered in Ireland (CRO 830456). It is independent of TikTok, Instagram and YouTube.
+
+Key facts:
+
+- Runs in the browser on phone and desktop, and can be added to the home screen. The app is at https://app.getclipadillo.com.
+- TikTok connects today and brings in supported account and post information. Content for Instagram and YouTube Shorts can be planned and prepared, then posted and recorded by hand.
+- Nothing is published without the creator reviewing and confirming it. A plan is never an automatic posting schedule.
+- Clipadillo does not promise views or followers.
+- Free plan: no card, coach, ideas board, plans, archive of up to 100 posts, daily repost picks, results and data export.
+- Pro: €9.99 a month or €99.99 a year (prices in euro; checkout adds any VAT or sales tax). First five Pro posts are free with no card. Cancel any time in the app.
+- Payments are handled by Stripe as merchant of record. Data is stored in the European Union.
+- Contact: hello@getclipadillo.com
+
+## Pages
+
+- [Home](https://getclipadillo.com/): what Clipadillo is and how the coach, plans and studio fit together
+- [Features](https://getclipadillo.com/features.html): coach, ideas, video editor, reposts, plans and results in detail
+- [Pricing](https://getclipadillo.com/pricing.html): Free and Pro, limits, the free trial, refunds and billing
+- [FAQ](https://getclipadillo.com/faq.html): straight answers to common questions
+- [Contact](https://getclipadillo.com/contact.html): help, privacy requests, security reports and billing
+
+## Policies
+
+- [Privacy Policy](https://getclipadillo.com/privacy.html): what data is collected, where it is stored, which providers are used and how to export or delete it
+- [Terms of Service](https://getclipadillo.com/terms.html): terms for using Clipadillo
+
+## Optional
+
+- [Full text](https://getclipadillo.com/llms-full.txt): the FAQ, features and pricing in one plain-text file

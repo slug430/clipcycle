@@ -168,3 +168,4 @@ h1 .dot,h2 .dot{color:var(--pink)}
 @media(max-width:380px){
 .float-card.rhythm{display:none}
 }
+.faq-group+.faq-group{margin-top:72px}.faq-page .heading h2{font-size:clamp(28px,3vw,38px)}.faq-more{margin-top:22px;font-size:15px}.faq-more a{color:var(--pink)}

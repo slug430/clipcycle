@@ -1,0 +1,144 @@
+# Clipadillo
+
+> Clipadillo is a web app for short-video creators. It is a content coach, planner and video studio in one: tailored video ideas, 4, 8 or 12-week plans, ideas you can save by voice, a video editor with hooks and captions, repost picks for older clips, and results that suggest what to try next. It has a Free plan, and Pro costs €9.99 a month or €99.99 a year.
+
+Clipadillo is made by Lumaca Labs Limited, registered in Ireland (CRO 830456). It is independent of TikTok, Instagram and YouTube.
+
+Key facts:
+
+- Runs in the browser on phone and desktop, and can be added to the home screen. The app is at https://app.getclipadillo.com.
+- TikTok connects today and brings in supported account and post information. Content for Instagram and YouTube Shorts can be planned and prepared, then posted and recorded by hand.
+- Nothing is published without the creator reviewing and confirming it. A plan is never an automatic posting schedule.
+- Clipadillo does not promise views or followers.
+- Free plan: no card, coach, ideas board, plans, archive of up to 100 posts, daily repost picks, results and data export.
+- Pro: €9.99 a month or €99.99 a year (prices in euro; checkout adds any VAT or sales tax). First five Pro posts are free with no card. Cancel any time in the app.
+- Payments are handled by Stripe as merchant of record. Data is stored in the European Union.
+- Contact: hello@getclipadillo.com
+
+## Features
+
+- **Coach:** tailored onboarding covers experience, niche, subjects, equipment, preferred formats, goals and available time. It gives specific video ideas and practical next steps. Suggestions are guidance to review and adapt; more context helps but does not guarantee performance.
+- **Ideas:** save an idea as a quick note or by voice where supported. Search your ideas, open a full brief, add an idea to a plan or take it into Create.
+- **Editor:** trim and split clips, arrange a sequence, adjust speed, framing, colour and sound, and add hooks, text and captions. Reuse saved styles, preview edits and export a new version while keeping the original. New footage, auto-captions and colour looks are part of Pro.
+- **Reposts:** browse your library as a grid of covers, see suggestions based on performance, age and reuse history, and prepare a fresh hook, caption and hashtags. Prioritise, pause or skip clips. Nothing publishes unattended.
+- **Plans:** choose a 4, 8 or 12-week direction with manageable weekly plans, and track work from planned to made to posted.
+- **Results:** a dashboard and per-post results using supported TikTok statistics and manually recorded Instagram or YouTube Shorts results. Comparisons are clues, not proof of cause.
+
+## Pricing
+
+| Plan | Price | Highlights |
+|---|---|---|
+| Free | €0, no card | Coach, ideas board, 4/8/12-week plans, TikTok post information, archive of up to 100 posts, repost picks (1 a day, 3 a week) with a hook, caption and 3 hashtags, results, data export and account deletion |
+| Pro | €9.99 a month or €99.99 a year | Everything in Free, archive of up to 500 posts, repost picks (4 a day, 20 a week), three AI-written hooks and captions in your voice, 5 hashtags, new footage with auto-captions and colour looks, scripts from ideas, TikTok draft delivery, priority support |
+
+Prices are in euro. Checkout shows the final total for your country, including any VAT or sales tax. The first five Pro posts are free with no card, and nothing is charged automatically afterwards. Refunds within 14 days of a charge unless the plan was heavily used.
+
+## Frequently asked questions
+
+### About Clipadillo
+
+**What is Clipadillo?**
+
+Clipadillo is a web app for people who make short videos. It is a content coach, planner and video studio in one: it suggests video ideas that fit what you make, builds a weekly plan you can keep, helps you edit and caption clips, and uses your results to suggest what to try next.
+
+**Who is Clipadillo for?**
+
+Short-form video creators at any stage. Beginners start with their goals, interests, equipment and the time they have. Established creators can also bring in their post history and recorded results.
+
+**Do I need an audience already?**
+
+No. You can start with nothing posted yet. The coach works from your niche, subjects, equipment, confidence and available time.
+
+**Who makes Clipadillo?**
+
+Clipadillo is a product of Lumaca Labs Limited, a company registered in Ireland (CRO 830456). It is independent of TikTok, Instagram and YouTube, and is not affiliated with or endorsed by them.
+
+### Using Clipadillo
+
+**Do I need to download an app?**
+
+No. Clipadillo runs in your web browser on phone and desktop. You can also add it to your home screen. On Android, open it in Chrome, open the three-dot menu and choose Install app or Add to Home screen. On iPhone, open it in Safari, tap Share and choose Add to Home Screen.
+
+**Which platforms does Clipadillo work with?**
+
+TikTok connects today and brings in supported account and post information. You can also plan and prepare content for Instagram and YouTube Shorts, then post it yourself and record the results by hand. You can upload your own footage too.
+
+**Will Clipadillo post anything without asking me?**
+
+No. Nothing is published on a schedule or in the background. You review and confirm anything before it is sent to TikTok, and a plan is never an automatic publishing schedule.
+
+**What does the coach do?**
+
+You tell it what you make, your goals, your equipment and how much time you have. It suggests specific video ideas and practical next steps that fit, and the more results you record, the more context it has. Suggestions are a starting point you can review and change.
+
+**Can I save ideas by voice?**
+
+Yes. Type an idea, or use the microphone to say it where your browser supports it. An idea can become a brief, go into your plan or go straight into Create.
+
+**What can the video editor do?**
+
+Trim and split clips, arrange a sequence and change the speed. Adjust framing, colour and sound, and add hooks, text and captions. Save styles for a consistent look, preview your edits and export a new version while keeping your original footage. Bringing in new footage, auto-captions and colour looks are part of Pro.
+
+**Can Clipadillo help me reuse older clips?**
+
+Yes. It looks through your library for clips worth posting again, using performance, age and reuse history, and helps you prepare a fresh hook, caption and hashtags. You can prioritise, pause or skip any clip.
+
+**How do plans work?**
+
+Choose a 4, 8 or 12-week direction and work through a manageable plan each week. Plans bring together fresh ideas, saved briefs and clips worth revisiting, and track each one from planned to made to posted. You can change the plan whenever your week changes.
+
+**Can Clipadillo guarantee more views or followers?**
+
+No, and nobody honestly can. Clipadillo helps you find ideas, keep a realistic plan, work faster and learn from what you post. Reach depends on your content, your audience and each platform.
+
+**Does Clipadillo use AI?**
+
+Some features use an external AI provider, Anthropic, which is named in the Privacy Policy. That includes the AI-written hooks and captions on Pro and during the free trial. Every suggestion is yours to accept, edit or ignore.
+
+### Plans and pricing
+
+**Is Clipadillo free?**
+
+Yes. The Free plan needs no card. It includes your tailored coach, an ideas board, 4, 8 or 12-week plans, supported TikTok post information, an archive of up to 100 posts, daily repost picks with a hook, caption and three hashtags, results, and account data export.
+
+**How much does Pro cost?**
+
+€9.99 a month, or €99.99 a year. Pro adds an archive of up to 500 posts, more repost picks, three AI-written hooks and captions in your voice, new footage with auto-captions and colour looks in the studio, scripts from your ideas, TikTok draft delivery and priority support. Checkout shows the final total for your country, including any VAT or sales tax, before you pay. See Pricing.
+
+**Is there a free trial?**
+
+Yes. Your first five posts on Pro are free and need no card. When they are used up, nothing is charged automatically: you stay on the Free plan until you choose to subscribe.
+
+**Can I cancel or get a refund?**
+
+You can cancel any time from inside the app, with no fee, and keep access to the end of the period you paid for. Email us within 14 days of a charge and we will refund it, as long as the plan has not been heavily used in that time. Any statutory right of withdrawal applies on top of this.
+
+**Who takes the payment?**
+
+Stripe is the merchant of record, through its Managed Payments service. Stripe is the seller on your receipt and handles any VAT or sales tax due in your country. Clipadillo never sees or stores your card details.
+
+### Your data
+
+**Who owns my videos?**
+
+You do. You keep ownership of the content you process through Clipadillo. Only upload footage you own or are allowed to use.
+
+**Where is my data stored?**
+
+The app's database and your archived media are stored in the European Union. Media sits in private storage that is never publicly listed. The Privacy Policy has the details.
+
+**Can I export or delete my data?**
+
+Yes. In Settings you can download your account data, manage your subscription and delete your account. You can download your video files from Library.
+
+**How do I get help?**
+
+Email hello@getclipadillo.com with the email address on your account and a short description. For billing, put “Billing” in the subject line.
+
+## Links
+
+- Website: https://getclipadillo.com/
+- App: https://app.getclipadillo.com
+- Privacy Policy: https://getclipadillo.com/privacy.html
+- Terms: https://getclipadillo.com/terms.html
+- Email: hello@getclipadillo.com
